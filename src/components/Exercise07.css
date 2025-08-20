@@ -1,0 +1,32 @@
+.app {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  font-family: Arial, sans-serif;
+  transition: all 0.3s ease;
+}
+
+.app.light {
+  background-color: #f5f5f5;
+  color: #000;
+}
+
+.app.dark {
+  background-color: #222;
+  color: #fff;
+}
+
+button {
+  margin: 10px;
+  padding: 8px 16px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+button:hover {
+  opacity: 0.8;
+}
